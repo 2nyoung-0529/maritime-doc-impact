@@ -1,0 +1,52 @@
+{
+  "version": "0.3",
+  "date": "2026-12-03",
+  "unchanged_files": {
+    "doc_engine.js": true,
+    "sea_input.json": true,
+    "sea_expected.json": true,
+    "DEMO_CARDS_DOC_v1_1.md": true
+  },
+  "canApprove_unchanged": true,
+  "tests": {
+    "engine": 25,
+    "followup": 30,
+    "ui_source_dom": 31,
+    "failures": 0
+  },
+  "static_html": {
+    "unique_ids": 38,
+    "all_literal_ui_ids_present": true,
+    "embedded_sources_match": true
+  },
+  "desktop_css_declarations": {
+    "stats_number_px": 20,
+    "stats_padding": "8px 12px",
+    "stats_margin": "8px 0",
+    "detail_max_height": "calc(100vh - 360px)",
+    "list_max_height": "calc(100vh - 380px)",
+    "readable_label_tokens_px": [
+      11,
+      12
+    ],
+    "applies_labels_above_width_px": 900,
+    "measured_rendering": false
+  },
+  "mobile_source_rules_preserved": true,
+  "approved_hold_csv": {
+    "origin": "ui_source_node_not_browser",
+    "file": "verification/sea_reviewed_actions_node.csv",
+    "rows": 1,
+    "columns": 18,
+    "checks": {
+      "answer_id": "SEA-05",
+      "revision_impact": "판단 보류",
+      "recommended_path": "출처 확인",
+      "final_path": "출처 확인",
+      "approval_status": "APPROVED"
+    }
+  },
+  "original_browser_csv_unchanged": true,
+  "actual_browser_1024x768_and_375px": "not_verified_in_this_session",
+  "independent_reviewer_live_report": "user_provided_v0.2_handoff_only"
+}

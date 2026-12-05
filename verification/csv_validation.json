@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-02",
+  "original_zip_sha256": "262b6d6a7abd177a7a47e683b76f3f0fb25f9748a130cde63addf16f058dcf43",
+  "source": "provided original browser download + Node source-test CSVs; no new live-browser downloads",
+  "files": [
+    {
+      "path": "browser_downloads/sea_final_list.csv",
+      "bytes": 675,
+      "sha256": "8dac71b55efe4d5776e0b771145b2f5ee6f9697e87d6920c501a6bdf6a5d5245",
+      "utf8_bom": true,
+      "columns": 18,
+      "data_rows": 1,
+      "consistent_width": true,
+      "headers": [
+        "answer_id",
+        "source_version",
+        "cited_clause_ids",
+        "base_version",
+        "target_version",
+        "revision_impact",
+        "formula_old_result",
+        "formula_new_result",
+        "quality_issue",
+        "quality_source",
+        "recommended_path",
+        "evidence_link_status",
+        "classification_origin",
+        "basis_hash",
+        "approval_status",
+        "reviewer_comment",
+        "final_path",
+        "prior_review_decision"
+      ],
+      "record": {
+        "answer_id": "SEA-01",
+        "source_version": "v2.0",
+        "cited_clause_ids": "LOC-FAIL-FORMULA",
+        "base_version": "v2.0",
+        "target_version": "v2.1",
+        "revision_impact": "재검토 후보",
+        "formula_old_result": "not-fail",
+        "formula_new_result": "Fail",
+        "quality_issue": "구판 수식의 문자적 해석 적절성 확인 필요|해당 Fail 조건 미충족을 테스트 전체 Pass로 확대 해석",
+        "quality_source": "preconfigured",
+        "recommended_path": "개정 대응 검토",
+        "evidence_link_status": "confirmed",
+        "classification_origin": "rule+preconfigured",
+        "basis_hash": "40cf88b9",
+        "approval_status": "APPROVED",
+        "reviewer_comment": "",
+        "final_path": "개정 대응 검토",
+        "prior_review_decision": "PASS"
+      }
+    },
+    {
+      "path": "reference_examples/sea_result_example_legacy_17cols.csv",
+      "bytes": 1572,
+      "sha256": "4fa7a7f146bc6d9ccfed4df272b78ccc4530770b6e4dd86d44b46eefb0b274e8",
+      "utf8_bom": true,
+      "columns": 17,
+      "data_rows": 6,
+      "consistent_width": true,
+      "headers": [
+        "answer_id",
+        "source_version",
+        "cited_clause_ids",
+        "base_version",
+        "target_version",
+        "revision_impact",
+        "formula_old_result",
+        "formula_new_result",
+        "quality_issue",
+        "quality_source",
+        "recommended_path",
+        "evidence_link_status",
+        "classification_origin",
+        "approval_status",
+        "reviewer_comment",
+        "final_path",
+        "prior_review_decision"
+      ]
+    },
+    {
+      "path": "sea_result_example.csv",
+      "bytes": 1652,
+      "sha256": "d6caf8d0e95044ec9e879b1dcc701eabf510d685314ca6980e31985d42607f50",
+      "utf8_bom": true,
+      "columns": 18,
+      "data_rows": 6,
+      "consistent_width": true,
+      "headers": [
+        "answer_id",
+        "source_version",
+        "cited_clause_ids",
+        "base_version",
+        "target_version",
+        "revision_impact",
+        "formula_old_result",
+        "formula_new_result",
+        "quality_issue",
+        "quality_source",
+        "recommended_path",
+        "evidence_link_status",
+        "classification_origin",
+        "basis_hash",
+        "approval_status",
+        "reviewer_comment",
+        "final_path",
+        "prior_review_decision"
+      ]
+    },
+    {
+      "path": "verification/sea_result_node.csv",
+      "bytes": 1652,
+      "sha256": "d6caf8d0e95044ec9e879b1dcc701eabf510d685314ca6980e31985d42607f50",
+      "utf8_bom": true,
+      "columns": 18,
+      "data_rows": 6,
+      "consistent_width": true,
+      "headers": [
+        "answer_id",
+        "source_version",
+        "cited_clause_ids",
+        "base_version",
+        "target_version",
+        "revision_impact",
+        "formula_old_result",
+        "formula_new_result",
+        "quality_issue",
+        "quality_source",
+        "recommended_path",
+        "evidence_link_status",
+        "classification_origin",
+        "basis_hash",
+        "approval_status",
+        "reviewer_comment",
+        "final_path",
+        "prior_review_decision"
+      ]
+    },
+    {
+      "path": "verification/csv_serialization_node.csv",
+      "bytes": 242,
+      "sha256": "5c16abfd386a403b78cfe9328056763dbc3a6b084eda817a83b5d3be808a0164",
+      "utf8_bom": true,
+      "columns": 2,
+      "data_rows": 12,
+      "consistent_width": true,
+      "headers": [
+        "case_id",
+        "reviewer_comment"
+      ],
+      "special_cells_verified": 12
+    }
+  ],
+  "tests": {
+    "original_js": {
+      "pass": 25,
+      "fail": 0
+    },
+    "followup_js_csv": {
+      "pass": 30,
+      "fail": 0
+    },
+    "ui_source_mock_dom": {
+      "pass": 11,
+      "fail": 0
+    }
+  },
+  "original_deployed_html": {
+    "bytes": 36982,
+    "sha256": "21c9d54c5c58b449b2ca4c111a3e69cf85ed1e2b4ba94d7be4f35a52b8ad684c",
+    "rebuild_identical": true
+  },
+  "reviewed_deployed_html": {
+    "bytes": 39266,
+    "sha256": "b09abb9cbd583476e55f2d661741a49f4595946bf09d4609e233559eb897cfb2",
+    "live_browser_retest": "not_completed_access_restricted"
+  }
+}

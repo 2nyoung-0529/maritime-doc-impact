@@ -1,0 +1,28 @@
+  PASS 1. 기대값 대조 SEA-01
+  PASS 1. 기대값 대조 SEA-02
+  PASS 1. 기대값 대조 SEA-03
+  PASS 1. 기대값 대조 SEA-04
+  PASS 1. 기대값 대조 SEA-05
+  PASS 1. 기대값 대조 SEA-06
+  PASS 2. ID 변경·순서 섞기에도 내용 판정 유지
+  PASS 3a. 버전 누락 → 보류
+  PASS 3b. 미대조 조항 → 보류  — CLAUSE_UNCOMPARED
+  PASS 3c. 연결 불완전 → 보류  — LINK_INCOMPLETE
+  PASS 4. 좌표 빈 문자열 → 0 계산 안 함(보류, 계산값 공란)  — 판단 보류/old=
+  PASS 4. 좌표 null → 0 계산 안 함(보류, 계산값 공란)  — 판단 보류/old=
+  PASS 4. 좌표 문자열 숫자 → 0 계산 안 함(보류, 계산값 공란)  — 판단 보류/old=
+  PASS 4. 좌표 미정의 키 → 0 계산 안 함(보류, 계산값 공란)  — 판단 보류/old=
+  PASS 4. (대조군) 정상 좌표는 계산됨
+  PASS 5. (−91,181) old=Fail  — Fail
+  PASS 5. (−91,181) new=Fail  — Fail
+  PASS 5. (−91,181) 두 표기 동일 → 영향 없음  — 영향 없음
+  PASS 6. 외부 approved:true 무시(초기 미승인)  — UNAPPROVED
+  PASS 6. basis_hash는 approved에 영향받지 않음
+  PASS 7. = 셀 앞 작은따옴표
+  PASS 7. + 셀 방어
+  PASS 7. @ 셀 방어
+  PASS 7. - 셀 방어
+  PASS 7. 정상 셀은 미변경
+
+== doc_engine 검증: 25 PASS / 0 FAIL ==
+
