@@ -1,0 +1,40 @@
+{
+  "version": "0.2",
+  "date": "2026-12-02",
+  "static_checks": {
+    "unique_ids": 37,
+    "literal_ui_id_references": 33,
+    "embedded_sources_match": true,
+    "no_placeholders": true
+  },
+  "unchanged_baseline_files": {
+    "doc_engine.js": true,
+    "sea_input.json": true,
+    "sea_expected.json": true,
+    "DEMO_CARDS_DOC_v1_1.md": true
+  },
+  "tests": {
+    "engine": 25,
+    "followup": 30,
+    "ui_source_dom": 29,
+    "failures": 0
+  },
+  "csv": {
+    "browser_downloads/sea_final_list.csv": {
+      "rows": 1,
+      "columns": 18,
+      "sha256": "8dac71b55efe4d5776e0b771145b2f5ee6f9697e87d6920c501a6bdf6a5d5245"
+    },
+    "verification/sea_result_node.csv": {
+      "rows": 6,
+      "columns": 18,
+      "sha256": "d6caf8d0e95044ec9e879b1dcc701eabf510d685314ca6980e31985d42607f50"
+    },
+    "verification/csv_serialization_node.csv": {
+      "rows": 12,
+      "columns": 2,
+      "sha256": "5c16abfd386a403b78cfe9328056763dbc3a6b084eda817a83b5d3be808a0164"
+    }
+  },
+  "actual_browser_rendering": "not_verified"
+}
