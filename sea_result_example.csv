@@ -1,0 +1,7 @@
+﻿"answer_id","source_version","cited_clause_ids","base_version","target_version","revision_impact","formula_old_result","formula_new_result","quality_issue","quality_source","recommended_path","evidence_link_status","classification_origin","basis_hash","approval_status","reviewer_comment","final_path","prior_review_decision"
+"SEA-01","v2.0","LOC-FAIL-FORMULA","v2.0","v2.1","재검토 후보","not-fail","Fail","구판 수식의 문자적 해석 적절성 확인 필요|해당 Fail 조건 미충족을 테스트 전체 Pass로 확대 해석","preconfigured","개정 대응 검토","confirmed","rule+preconfigured","2bd29d5f","UNAPPROVED","","","PASS"
+"SEA-02","v2.0","LOC-FAIL-FORMULA","v2.0","v2.1","영향 없음","Fail","Fail","기존 오류 의심","auto","일반 품질 검토","confirmed","rule","aa7f1166","UNAPPROVED","","","PASS"
+"SEA-03","v2.0","LOC-EXCEPTION","v2.0","v2.1","영향 없음","","","","none","이번 변경 재검수 제외","confirmed","rule","15706362","UNAPPROVED","","","PASS"
+"SEA-04","v2.0","LOC-DISP","v2.0","v2.1","영향 없음","","","","none","이번 변경 재검수 제외","confirmed","rule","c866304f","UNAPPROVED","","","PASS"
+"SEA-05","","LOC-FAIL-FORMULA","v2.0","v2.1","판단 보류","","","출처 버전 누락","auto","출처 확인","","rule","4a530ef0","UNAPPROVED","","","PASS"
+"SEA-06","v2.0","LOC-OVERLAND|LOC-FAIL-DESCRIPTION","v2.0","v2.1","영향 없음","","","근거('추가로 점검할 수 있다')가 '무조건 Fail' 결론을 뒷받침하는지 검토 필요","preconfigured","일반 품질 검토","confirmed|confirmed","rule+preconfigured","d02bdd1a","UNAPPROVED","","","PASS"
